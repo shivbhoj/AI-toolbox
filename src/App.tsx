@@ -1,40 +1,32 @@
+/**
+ * @deprecated AI-toolbox is deprecated and archived.
+ * Creator ideation, drafting, approval, and multi-channel publishing have been
+ * consolidated into https://github.com/shivbhoj/niche-scouter.
+ */
 import React from 'react';
-import { BrowserRouter as Router, Route, Routes, Link } from 'react-router-dom';
-import Dashboard from './pages/Dashboard';
-import NameGenerator from './pages/NameGenerator';
-import NicheFinder from './pages/NicheFinder';
-import LandingPage from './pages/LandingPage';
-import LaunchPlan from './pages/LaunchPlan';
-import MarketingAdvisor from './pages/MarketingAdvisor';
-import Vault from './pages/Vault';
-import NotFound from './pages/NotFound';
+
+const NICHE_SCOUTER_URL = 'https://github.com/shivbhoj/niche-scouter';
 
 const App: React.FC = () => (
-  <Router>
-    <div className="bg-gray-900 min-h-screen text-white">
-      <nav className="flex justify-between items-center px-8 py-4 border-b border-gray-800">
-        <div className="font-bold text-2xl flex items-center">
-          <span className="mr-3">🧰</span> AI Toolbox
-        </div>
-        <ul className="flex gap-8">
-          <li><Link to="/">Dashboard</Link></li>
-          <li><Link to="/tools">Tools</Link></li>
-          <li><Link to="/resources">Resources</Link></li>
-          <li><Link to="/community">Community</Link></li>
-        </ul>
-      </nav>
-      <Routes>
-        <Route path="/" element={<Dashboard />} />
-        <Route path="/tools/name-generator" element={<NameGenerator />} />
-        <Route path="/tools/niche-finder" element={<NicheFinder />} />
-        <Route path="/tools/landing-page" element={<LandingPage />} />
-        <Route path="/tools/launch-plan" element={<LaunchPlan />} />
-        <Route path="/tools/marketing-advisor" element={<MarketingAdvisor />} />
-        <Route path="/tools/vault" element={<Vault />} />
-        <Route path="*" element={<NotFound />} />
-      </Routes>
+  <main className="bg-gray-900 min-h-screen text-white flex items-center justify-center p-8">
+    <div className="max-w-xl border border-gray-800 rounded-lg p-8 bg-gray-950">
+      <div className="text-xs uppercase tracking-widest text-amber-400 mb-3">
+        Deprecated Repository
+      </div>
+      <h1 className="text-2xl font-bold mb-4">AI Toolbox has moved to Niche Scouter</h1>
+      <p className="text-gray-300 leading-relaxed mb-6">
+        This prototype is archived and no longer maintained. The end-to-end creator workflow
+        — from unlocked niche reports to rich-text drafting, channel formatting, approval, and
+        publishing — is now owned by <strong>niche-scouter</strong>.
+      </p>
+      <a
+        href={NICHE_SCOUTER_URL}
+        className="inline-block px-5 py-2.5 rounded-full bg-white text-gray-900 font-medium text-sm"
+      >
+        Open shivbhoj/niche-scouter →
+      </a>
     </div>
-  </Router>
+  </main>
 );
 
 export default App;
